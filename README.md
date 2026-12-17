@@ -50,7 +50,7 @@
 
 | Project | Description |
 | --- | --- |
-| **[nixxsript](https://github.com/amabel1234/nixxsript)** | Multi-module **Legends Of Speed** hub for Roblox — loader + 14 modules, theme Crimson & NixxTeam, auto farm, auto rebirth, pets, rewards, teleports & more. |
+| **[Nixxsript](https://nixx.lol)** | Multi-module **Legends Of Speed** hub for Roblox — loader + 14 modules, theme Crimson & NixxTeam, auto farm, auto rebirth, pets, rewards, teleports & more. |
 | **[nixx.lol](https://nixx.lol)** | Roblox script store, CDN, raw code generator, obfuscator & AI chat. |
 | **[nixx-covers](https://github.com/amabel1234/nixx-covers)** | Public cover images for Nixx Store. |
 | **[bukaenc](https://bukaenc.vercel.app)** | Nixx Lua Decoder — standalone client-side Lua/Luau decoder & beautifier. |
