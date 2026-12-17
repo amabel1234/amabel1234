@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#06060A"/>
+      <stop offset="0.5" stop-color="#0F081B"/>
+      <stop offset="1" stop-color="#06060A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="380" y1="0" x2="820" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#AA50FF"/>
+      <stop offset="0.5" stop-color="#FF3CAA"/>
+      <stop offset="1" stop-color="#AA50FF"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#AA50FF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FF3CAA" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#AA50FF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#AA50FF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#AA50FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FF3CAA" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#FF3CAA" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#AA50FF" stroke-opacity="0.07"/>
+    </pattern>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="260" fill="url(#bg)"/>
+  <rect width="1200" height="260" fill="url(#grid)"/>
+
+  <circle cx="220" cy="70" r="260" fill="url(#glowA)"/>
+  <circle cx="1000" cy="200" r="260" fill="url(#glowB)"/>
+  <circle cx="600" cy="130" r="150" fill="url(#glowA)" opacity="0.35" filter="url(#soft)"/>
+
+  <!-- corner brackets -->
+  <path d="M28 58V28H58" stroke="#AA50FF" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
+  <path d="M1142 28H1172V58" stroke="#FF3CAA" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
+  <path d="M28 202V232H58" stroke="#FF3CAA" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
+  <path d="M1142 232H1172V202" stroke="#AA50FF" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- tiny status dots -->
+  <circle cx="66" cy="64" r="5" fill="#FF5F57"/>
+  <circle cx="86" cy="64" r="5" fill="#FEBC2E"/>
+  <circle cx="106" cy="64" r="5" fill="#28C840"/>
+  <text x="126" y="69" font-family="'Courier New',Consolas,monospace" font-size="14" fill="#7D7D8C" letter-spacing="1">nixx@github:~$ whoami</text>
+
+  <!-- title -->
+  <text x="600" y="140" text-anchor="middle" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-weight="900" font-size="92" letter-spacing="14" fill="url(#accent)">NIXX</text>
+
+  <!-- subtitle -->
+  <text x="600" y="180" text-anchor="middle" font-family="'Courier New',Consolas,monospace" font-size="17" fill="#C9C9DC" letter-spacing="3">ROBLOX SCRIPTS  •  WEB TOOLS  •  nixx.lol</text>
+
+  <!-- animated underline -->
+  <rect x="450" y="200" width="300" height="3" rx="1.5" fill="url(#line)">
+    <animate attributeName="width" values="140;300;140" dur="4.5s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="530;450;530" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- side deco -->
+  <g opacity="0.8">
+    <rect x="60" y="186" width="8" height="28" rx="2" fill="#AA50FF"/>
+    <rect x="74" y="176" width="8" height="38" rx="2" fill="#B86BFF"/>
+    <rect x="88" y="192" width="8" height="22" rx="2" fill="#FF3CAA"/>
+    <rect x="1104" y="188" width="8" height="26" rx="2" fill="#FF3CAA"/>
+    <rect x="1118" y="176" width="8" height="38" rx="2" fill="#B86BFF"/>
+    <rect x="1132" y="186" width="8" height="28" rx="2" fill="#AA50FF"/>
+  </g>
+</svg>

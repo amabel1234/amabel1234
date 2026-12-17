@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0E,50:7B2CBF,100:FF3CAA&height=190&section=header&text=NIXX&fontSize=72&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Developer%20%E2%80%A2%20Roblox%20Scripts%20%E2%80%A2%20Web%20Tools&descAlignY=58&descSize=16" width="100%" />
+<img src="assets/banner.svg" alt="NIXX" width="100%" />
 
 <a href="https://nixx.lol">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=AA50FF&center=true&vCenter=true&width=620&lines=Welcome+to+my+profile+%F0%9F%91%8B;I+build+Roblox+scripts+%26+web+tools;Founder+of+nixx.lol;Always+free+%26+keyless+%E2%9C%A8" alt="Typing SVG" />
@@ -19,11 +19,14 @@
 
 ## About Me
 
-- Founder & developer behind **[nixx.lol](https://nixx.lol)** — Roblox script store, CDN, raw code & tools.
-- I build **Lua / Luau script hubs**, **web apps**, and **automation tooling**.
-- Currently working on **Nixxsript** — a multi-module [Legends Of Speed](https://www.roblox.com) hub (loader + 14 modules).
-- Ask me about **Lua/Luau, JavaScript/TypeScript, Vercel, Cloudflare, Redis**.
-- Fun fact: my scripts are always **free & keyless** — if you see them behind a key system, it's a stolen re-upload.
+```bash
+$ cat ~/nixx/profile.txt
+> Founder & developer behind nixx.lol — Roblox script store, CDN, raw code & tools
+> I build Lua / Luau script hubs, web apps, and automation tooling
+> Currently working on Nixxsript — a multi-module Legends Of Speed hub (loader + 14 modules)
+> Ask me about Lua/Luau, JavaScript/TypeScript, Vercel, Cloudflare, Redis
+> Fun fact: my scripts are always free & keyless — if you see them behind a key system, it's a stolen re-upload
+```
 
 ---
 
@@ -40,7 +43,7 @@
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
 </div>
 
@@ -48,19 +51,62 @@
 
 ## Featured Projects
 
-| Project | Description |
-| --- | --- |
-| **[Nixxsript](https://nixx.lol)** | Multi-module **Legends Of Speed** hub for Roblox — loader + 14 modules, theme Crimson & NixxTeam, auto farm, auto rebirth, pets, rewards, teleports & more. |
-| **[nixx.lol](https://nixx.lol)** | Roblox script store, CDN, raw code generator, obfuscator & AI chat. |
-| **[nixx-covers](https://github.com/amabel1234/nixx-covers)** | Public cover images for Nixx Store. |
-| **[bukaenc](https://bukaenc.vercel.app)** | Nixx Lua Decoder — standalone client-side Lua/Luau decoder & beautifier. |
-| **[apinex](https://github.com/amabel1234/apinex)** | Executor-facing API for the NIXX username-only 24-hour access system. |
-| **[nixyes](https://nixyes.vercel.app)** | Nixx AI — full-stack chat app. |
-| **[newprojeck](https://github.com/amabel1234/newprojeck)** | NIXX Products — storefront statis + Vercel Functions untuk katalog PostgreSQL. |
-| **[nixx-donation](https://nixx-donation.vercel.app)** | Donation page with cyber neon glassmorphism style. |
-| **[nixstore](https://nixstore.vercel.app)** | Nix Store web catalog. |
-| **[nixcooll](https://nixcooll.vercel.app)** | Portfolio V2 — animated responsive portfolio. |
-| **[nixig-downloader](https://nixdr-amabels-projects-b4122edb.vercel.app)** | Nix Instagram downloader web app. |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ⚡ Nixxsript
+Multi-module **Legends Of Speed** hub for Roblox — loader + 14 modules, theme Crimson & NixxTeam, auto farm, auto rebirth, pets, rewards, teleports & more.
+
+`Lua` · `Luau` · `Roblox`
+
+</td>
+<td width="50%" valign="top">
+
+### 🛒 nixx.lol
+Roblox script store, CDN, raw code generator, obfuscator, license system & Nixx AI chat.
+
+`JavaScript` · `Vercel` · `Cloudflare`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔓 bukaenc
+Nixx Lua Decoder — standalone client-side Lua/Luau decoder & beautifier, no backend needed.
+
+`JavaScript` · `Lua`
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 nixyes
+Nixx AI — full-stack chat application with modern UI.
+
+`TypeScript` · `Next.js`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📦 newprojeck
+NIXX Products — storefront statis + Vercel Functions untuk katalog PostgreSQL.
+
+`JavaScript` · `PostgreSQL`
+
+</td>
+<td width="50%" valign="top">
+
+### 💎 nixx-donation
+Donation page with cyber neon glassmorphism style.
+
+`CSS` · `HTML`
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -68,8 +114,12 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=amabel1234&show_icons=true&theme=radical&hide_border=true&bg_color=0D0D12&title_color=AA50FF&icon_color=FF3CAA&text_color=E5E5F0&rank_icon=github" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amabel1234&layout=compact&theme=radical&hide_border=true&bg_color=0D0D12&title_color=AA50FF&text_color=E5E5F0&langs_count=8" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amabel1234&theme=radical" width="100%" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amabel1234&theme=radical" height="180" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=amabel1234&theme=radical" height="180" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=amabel1234&theme=radical" height="180" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=amabel1234&theme=radical&utcOffset=7" height="180" />
 
 <br/>
 
@@ -77,11 +127,8 @@
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=amabel1234&bg_color=0D0D12&color=AA50FF&line=FF3CAA&point=FFFFFF&area=true&hide_border=true&radius=8" width="100%" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=amabel1234&theme=radical&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=7" />
+<img src="https://github-readme-stats.vercel.app/api?username=amabel1234&show_icons=true&theme=radical&hide_border=true&bg_color=0D0D12&title_color=AA50FF&icon_color=FF3CAA&text_color=E5E5F0&rank_icon=github" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amabel1234&layout=compact&theme=radical&hide_border=true&bg_color=0D0D12&title_color=AA50FF&text_color=E5E5F0&langs_count=8" height="165" />
 
 </div>
 
@@ -93,6 +140,7 @@
 
 [![Discord](https://img.shields.io/badge/Join%20Nixx%20Discord-KxPGDS3U-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/KxPGDS3U)
 [![Website](https://img.shields.io/badge/nixx.lol-AA50FF?style=flat-square&logo=googlechrome&logoColor=white)](https://nixx.lol)
+[![Stars](https://img.shields.io/github/stars/amabel1234?style=flat-square&color=AA50FF&label=Stars)](https://github.com/amabel1234?tab=repositories)
 
 <sub>Made with ❤️ by <b>NIXX</b> · <a href="https://nixx.lol">nixx.lol</a></sub>
 
